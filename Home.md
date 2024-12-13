@@ -30,3 +30,5 @@ Navigating over to my view reviews page. I have added the functionality to edit 
 You can see I am in the editor here and have reduced the review score from 100 to 90.
 ![Change review](https://github.com/user-attachments/assets/fbf7f5f0-5c51-46b2-b1ae-8760568e3924)
 
+Now you can see that particular game has been removed as the highest rated game and replaced with the next highest rated game
+![new new higest game](https://github.com/user-attachments/assets/47e66f0c-8392-45e8-8ecf-3540e65f3661)
