@@ -26,3 +26,7 @@ Because I reviewed this game with a higher score than the previous highest score
 
 Navigating over to my view reviews page. I have added the functionality to edit or delete games.
 ![edit or delete](https://github.com/user-attachments/assets/6f0eb9b2-3085-4af7-8ae8-cd4c6491ddaf)
+
+You can see I am in the editor here and have reduced the review score from 100 to 90.
+![Change review](https://github.com/user-attachments/assets/fbf7f5f0-5c51-46b2-b1ae-8760568e3924)
+
