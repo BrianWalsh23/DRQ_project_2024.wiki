@@ -23,3 +23,6 @@ Upon adding the game you can see it has been added to the library successfully.
 
 Because I reviewed this game with a higher score than the previous highest score, you can see this section has been updated.
 ![new highest rated game](https://github.com/user-attachments/assets/4d9a7930-0491-4820-8c37-1e4d8a91f5df)
+
+Navigating over to my view reviews page. I have added the functionality to edit or delete games.
+![edit or delete](https://github.com/user-attachments/assets/6f0eb9b2-3085-4af7-8ae8-cd4c6491ddaf)
