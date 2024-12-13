@@ -13,3 +13,8 @@ Here it displays all games that I have entered into my database and filtered the
 
 At the bottom I have included my highest rated game which updates every time a game is entered with a higher review score
 ![Highest rated game](https://github.com/user-attachments/assets/67da6517-43e9-4162-a8e3-ea8b3e0e41dc)
+
+This is my add game screen.
+I have entered all my details for a new game entry and I will add it to my library
+![Add game screen](https://github.com/user-attachments/assets/420f5ca6-6d4e-41d7-b91e-ce87a9cdbf87)
+
