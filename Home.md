@@ -10,3 +10,6 @@ Most importantly I wanted to leave my own review score and be able to update it 
 This is my homepage and games library.
 Here it displays all games that I have entered into my database and filtered them by platform
 ![Homepage](https://github.com/user-attachments/assets/69f14220-dfd4-4807-a7bf-719fb3831458)
+
+At the bottom I have included my highest rated game which updates every time a game is entered with a higher review score
+![Highest rated game](https://github.com/user-attachments/assets/67da6517-43e9-4162-a8e3-ea8b3e0e41dc)
