@@ -36,3 +36,5 @@ Now you can see that particular game has been removed as the highest rated game 
 I can also delete that game from my library if I choose.
 ![edit or delete](https://github.com/user-attachments/assets/334523cc-421c-40f4-a153-cd14875f9898)
 
+After clicking delete you can see the game has been successfully deleted from my database.
+![delete function](https://github.com/user-attachments/assets/4ebbe633-7498-451c-985c-5e3d71c42300)
