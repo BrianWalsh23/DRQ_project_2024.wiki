@@ -18,3 +18,6 @@ This is my add game screen.
 I have entered all my details for a new game entry and I will add it to my library
 ![Add game screen](https://github.com/user-attachments/assets/420f5ca6-6d4e-41d7-b91e-ce87a9cdbf87)
 
+Upon adding the game you can see it has been added to the l
+![Added DA 2](https://github.com/user-attachments/assets/9da60435-8b78-4a0b-a4eb-d6794db5ff73)
+ibrary successfully.
