@@ -1,6 +1,7 @@
 Welcome to my games library wiki!
 
 My aim for this project was to have one location where I can enter all my games into one library.
+
 I wanted to separate my games between the three platforms that I own (PC, Xbox and PS5).
 Most importantly I wanted to leave my own review score and be able to update it as time goes on or if my opinion changes.
 
